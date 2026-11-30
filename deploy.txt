@@ -1,0 +1,4 @@
+esp32-lab-core-v1
+6
+3a631e20b774835b0c9bd5e7bc5db5f3d1fb5515beae0bb18a737fc27b265214
+6
