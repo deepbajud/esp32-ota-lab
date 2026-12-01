@@ -23,5 +23,10 @@
     "build": 10,
     "name": "TITAN X",
     "description": "Telegram, cloud gateway, visual rules, virtual city, multiplayer and NEXUS labs."
+  },
+  {
+    "build": 11,
+    "name": "TITAN X \u2014 Telegram Fix",
+    "description": "HTTPS worker cleanup, PSRAM JSON buffers and bounded outgoing queue."
   }
 ]
