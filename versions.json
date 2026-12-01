@@ -13,5 +13,10 @@
     "build": 8,
     "name": "Nexus PRO",
     "description": "Wireless intelligence, PSRAM and dual-core benchmarks, synchronized virtual automation."
+  },
+  {
+    "build": 9,
+    "name": "Nexus PRO \u2014 Wi-Fi Fix",
+    "description": "Build 8 features with corrected wireless scan and result handling."
   }
 ]
