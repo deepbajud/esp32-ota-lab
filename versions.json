@@ -18,5 +18,10 @@
     "build": 9,
     "name": "Nexus PRO \u2014 Wi-Fi Fix",
     "description": "Build 8 features with corrected wireless scan and result handling."
+  },
+  {
+    "build": 10,
+    "name": "TITAN X",
+    "description": "Telegram, cloud gateway, visual rules, virtual city, multiplayer and NEXUS labs."
   }
 ]
