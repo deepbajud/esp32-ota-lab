@@ -8,5 +8,10 @@
     "build": 7,
     "name": "Playground X",
     "description": "Multiplayer games, collaboration and hardware analyzer."
+  },
+  {
+    "build": 8,
+    "name": "Nexus PRO",
+    "description": "Wireless intelligence, PSRAM and dual-core benchmarks, synchronized virtual automation."
   }
 ]
