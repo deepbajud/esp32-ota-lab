@@ -1,0 +1,12 @@
+[
+  {
+    "build": 6,
+    "name": "Core PRO",
+    "description": "Remote console, configuration, telemetry and OTA core."
+  },
+  {
+    "build": 7,
+    "name": "Playground X",
+    "description": "Multiplayer games, collaboration and hardware analyzer."
+  }
+]
