@@ -43,5 +43,10 @@
     "build": 14,
     "name": "TITAN X \u2014 Industrial PRO",
     "description": "Lean common core + Modbus TCP, dynamic registers and live web synchronization."
+  },
+  {
+    "build": 15,
+    "name": "TITAN X \u2014 Virtual PLC",
+    "description": "Lean core plus 8 virtual inputs, 8 outputs, 8 programmable logic blocks, persistent program and web editor."
   }
 ]
