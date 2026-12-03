@@ -38,5 +38,10 @@
     "build": 13,
     "name": "TITAN X \u2014 Industrial Gateway",
     "description": "Bench Modbus TCP + live web register synchronization, acknowledged writes, trend and session CSV."
+  },
+  {
+    "build": 14,
+    "name": "TITAN X \u2014 Industrial PRO",
+    "description": "Lean common core + Modbus TCP, dynamic registers and live web synchronization."
   }
 ]
