@@ -48,5 +48,10 @@
     "build": 15,
     "name": "TITAN X \u2014 Virtual PLC",
     "description": "Lean core plus 8 virtual inputs, 8 outputs, 8 programmable logic blocks, persistent program and web editor."
+  },
+  {
+    "build": 16,
+    "name": "TITAN X \u2014 Digital Twin",
+    "description": "Lean virtual jet process simulation, recipe, manual mode, Modbus TCP and animated web monitor."
   }
 ]
