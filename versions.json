@@ -53,5 +53,10 @@
     "build": 16,
     "name": "TITAN X \u2014 Digital Twin",
     "description": "Lean virtual jet process simulation, recipe, manual mode, Modbus TCP and animated web monitor."
+  },
+  {
+    "build": 17,
+    "name": "TITAN X \u2014 Industrial Black Box",
+    "description": "Lean virtual batch simulator + bounded NVS history, recorded trends, events, replay and CSV export."
   }
 ]
