@@ -58,5 +58,10 @@
     "build": 17,
     "name": "TITAN X \u2014 Industrial Black Box",
     "description": "Lean virtual batch simulator + bounded NVS history, recorded trends, events, replay and CSV export."
+  },
+  {
+    "build": 18,
+    "name": "TITAN X \u2014 HMI Designer Studio",
+    "description": "Lean 32-word Modbus bank + browser visual designer, multi-page runtime and live confirmed writes."
   }
 ]
