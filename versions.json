@@ -68,5 +68,10 @@
     "build": 19,
     "name": "TITAN X \u2014 Private Cloud OS",
     "description": "On-device HTTP + WebSocket, local login, shared Modbus words, bounded NVS text/history, setup-AP local OTA."
+  },
+  {
+    "build": 20,
+    "name": "TITAN X \u2014 Industrial Recipe Studio",
+    "description": "Three persistent recipes, 12 steps each, virtual process, bounded repeats, input waits, Modbus and MQTT."
   }
 ]
