@@ -73,5 +73,10 @@
     "build": 20,
     "name": "TITAN X \u2014 Industrial Recipe Studio",
     "description": "Three persistent recipes, 12 steps each, virtual process, bounded repeats, input waits, Modbus and MQTT."
+  },
+  {
+    "build": 21,
+    "name": "TITAN X BRAIN",
+    "description": "Four-channel online statistical learning, drift and anomaly detection, virtual trip, HMI and MQTT."
   }
 ]
