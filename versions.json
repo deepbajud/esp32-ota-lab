@@ -78,5 +78,10 @@
     "build": 21,
     "name": "TITAN X BRAIN",
     "description": "Four-channel online statistical learning, drift and anomaly detection, virtual trip, HMI and MQTT."
+  },
+  {
+    "build": 22,
+    "name": "TITAN X SMART CITY",
+    "description": "Four virtual road approaches, adaptive/fixed/manual signals, ambulance priority, day/night and Modbus control."
   }
 ]
