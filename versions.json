@@ -83,5 +83,10 @@
     "build": 22,
     "name": "TITAN X SMART CITY",
     "description": "Four virtual road approaches, adaptive/fixed/manual signals, ambulance priority, day/night and Modbus control."
+  },
+  {
+    "build": 23,
+    "name": "TITAN X PRODUCTION COUNTER",
+    "description": "Physical dry-contact input GPIO18, debounced 32-bit counts, production target, recent rate and Modbus."
   }
 ]
