@@ -93,5 +93,10 @@
     "build": 24,
     "name": "TITAN X INDUSTRIAL I/O STATION",
     "description": "Three dry-contact buttons, good/reject counts, logical run/stop, live input monitoring and optional input-only expansion."
+  },
+  {
+    "build": 25,
+    "name": "TITAN X INDUSTRIAL I/O STATION \u2014 FULL 7 INPUT",
+    "description": "Seven enabled physical input channels, good/reject/start-stop, reset and three auxiliary counters. External pull-ups required."
   }
 ]
