@@ -88,5 +88,10 @@
     "build": 23,
     "name": "TITAN X PRODUCTION COUNTER",
     "description": "Physical dry-contact input GPIO18, debounced 32-bit counts, production target, recent rate and Modbus."
+  },
+  {
+    "build": 24,
+    "name": "TITAN X INDUSTRIAL I/O STATION",
+    "description": "Three dry-contact buttons, good/reject counts, logical run/stop, live input monitoring and optional input-only expansion."
   }
 ]
