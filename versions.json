@@ -98,5 +98,10 @@
     "build": 25,
     "name": "TITAN X INDUSTRIAL I/O STATION \u2014 FULL 7 INPUT",
     "description": "Seven enabled physical input channels, good/reject/start-stop, reset and three auxiliary counters. External pull-ups required."
+  },
+  {
+    "build": 26,
+    "name": "TITAN X VIRTUAL PLC PRO",
+    "description": "16 programmable rungs, 3 existing dry-contact switches, virtual I/O, timers, counters and registers; local AP and MQTT editor."
   }
 ]
