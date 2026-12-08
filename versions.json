@@ -113,5 +113,10 @@
     "build": 28,
     "name": "TITAN X FACTORY LIVE \u2014 DIRECT INPUT DIAGNOSTICS",
     "description": "Five physical pull-up inputs enabled; serial input-state diagnostics; unchanged factory and Core PRO behavior."
+  },
+  {
+    "build": 29,
+    "name": "TITAN X \u2014 PROCESS WORLD",
+    "description": "Five verified dry-contact switches; ESP32 timed virtual fill/mix/drain, manual sequencing, live plant HMI, recipe settings, alarms, session batch history and Modbus TCP."
   }
 ]
