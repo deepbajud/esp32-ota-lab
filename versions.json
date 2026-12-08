@@ -103,5 +103,10 @@
     "build": 26,
     "name": "TITAN X VIRTUAL PLC PRO",
     "description": "16 programmable rungs, 3 existing dry-contact switches, virtual I/O, timers, counters and registers; local AP and MQTT editor."
+  },
+  {
+    "build": 27,
+    "name": "TITAN X FACTORY LIVE \u2014 5 SWITCH PANEL",
+    "description": "Physical good/reject/start-stop, optional verified free GPIO reset/alarm, virtual conveyor, live event counters and Modbus."
   }
 ]
