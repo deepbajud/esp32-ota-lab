@@ -108,5 +108,10 @@
     "build": 27,
     "name": "TITAN X FACTORY LIVE \u2014 5 SWITCH PANEL",
     "description": "Physical good/reject/start-stop, optional verified free GPIO reset/alarm, virtual conveyor, live event counters and Modbus."
+  },
+  {
+    "build": 28,
+    "name": "TITAN X FACTORY LIVE \u2014 DIRECT INPUT DIAGNOSTICS",
+    "description": "Five physical pull-up inputs enabled; serial input-state diagnostics; unchanged factory and Core PRO behavior."
   }
 ]
