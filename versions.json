@@ -118,5 +118,15 @@
     "build": 29,
     "name": "TITAN X \u2014 PROCESS WORLD",
     "description": "Five verified dry-contact switches; ESP32 timed virtual fill/mix/drain, manual sequencing, live plant HMI, recipe settings, alarms, session batch history and Modbus TCP."
+  },
+  {
+    "build": 30,
+    "name": "TITAN X WORLD CONNECT",
+    "description": "Five physical switches, HTTPS public data, diagnostics, optional AI/webhook/Telegram send, scheduled public GET, live response studio."
+  },
+  {
+    "build": 31,
+    "name": "TITAN X NETWORK COMMANDER",
+    "description": "Five-switch authorized private LAN ARP inventory, MAC-change evidence, read-only Modbus TCP, DNS and port diagnostics, monitoring."
   }
 ]
