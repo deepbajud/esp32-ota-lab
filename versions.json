@@ -128,5 +128,10 @@
     "build": 31,
     "name": "TITAN X NETWORK COMMANDER",
     "description": "Five-switch authorized private LAN ARP inventory, MAC-change evidence, read-only Modbus TCP, DNS and port diagnostics, monitoring."
+  },
+  {
+    "build": 32,
+    "name": "TITAN X INDUSTRIAL NEXUS",
+    "description": "Five switches, real Modbus TCP HMI server, central production state, web SCADA and alarm/event history."
   }
 ]
