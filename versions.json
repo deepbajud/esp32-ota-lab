@@ -133,5 +133,10 @@
     "build": 32,
     "name": "TITAN X INDUSTRIAL NEXUS",
     "description": "Five switches, real Modbus TCP HMI server, central production state, web SCADA and alarm/event history."
+  },
+  {
+    "build": 33,
+    "name": "TITAN X SIGNAL LAB",
+    "description": "HMI commissioning bench: 3 deterministic virtual signal patterns, 5 physical inputs, real Modbus TCP and web synchronization."
   }
 ]
