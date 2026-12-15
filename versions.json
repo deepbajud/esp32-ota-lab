@@ -138,5 +138,10 @@
     "build": 33,
     "name": "TITAN X SIGNAL LAB",
     "description": "HMI commissioning bench: 3 deterministic virtual signal patterns, 5 physical inputs, real Modbus TCP and web synchronization."
+  },
+  {
+    "build": 34,
+    "name": "TITAN X SERVICE DESK",
+    "description": "Five service call inputs, shared HMI / web acknowledgement and resolution, response timing, Modbus and event CSV."
   }
 ]
