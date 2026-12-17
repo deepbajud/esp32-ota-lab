@@ -143,5 +143,10 @@
     "build": 34,
     "name": "TITAN X SERVICE DESK",
     "description": "Five service call inputs, shared HMI / web acknowledgement and resolution, response timing, Modbus and event CSV."
+  },
+  {
+    "build": 35,
+    "name": "TITAN X PULSE LINE",
+    "description": "Five-switch batch counter, native Modbus HMI, live yield and event export."
   }
 ]
