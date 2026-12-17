@@ -153,5 +153,10 @@
     "build": 36,
     "name": "TITAN X THERMAL 36",
     "description": "Simulated temperature, physical GPIO13 alarm and shared HMI / web controls."
+  },
+  {
+    "build": 37,
+    "name": "TITAN X THERMAL 37",
+    "description": "Repeating alarm, 30 second phases, GPIO13 and HMI lamp, dashboard siren and Alarm OFF."
   }
 ]
