@@ -148,5 +148,10 @@
     "build": 35,
     "name": "TITAN X PULSE LINE",
     "description": "Five-switch batch counter, native Modbus HMI, live yield and event export."
+  },
+  {
+    "build": 36,
+    "name": "TITAN X THERMAL 36",
+    "description": "Simulated temperature, physical GPIO13 alarm and shared HMI / web controls."
   }
 ]
