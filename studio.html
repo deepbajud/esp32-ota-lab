@@ -74,7 +74,136 @@ select{background:#142b40;color:#ecf5ff;border:1px solid #47627b;border-radius:8
 <style>
 #designerModule{--dline:#35516b;--dblue:#80cfff;--dorange:#ffad57;padding:16px;overflow:hidden;background:linear-gradient(140deg,#1d3b53,#102438)}#designerModule h2{margin:5px 0;color:var(--dorange);font-size:26px}#designerModule .dsBar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0}#designerModule .dsBar button,#designerModule .dsTools button{font-size:12px;padding:8px 10px}#designerModule .dsBar select{width:auto;max-width:180px;font-size:12px;padding:7px}#designerModule .dsLayout{display:grid;grid-template-columns:112px minmax(0,1fr) 196px;gap:9px;align-items:start}#designerModule .dsSide{background:#102235;border:1px solid var(--dline);border-radius:10px;padding:9px;min-width:0}#designerModule .dsSide h3{font-size:12px;letter-spacing:1px;text-transform:uppercase;margin:0 0 10px;color:#a5c8e5}#designerModule .dsTools{display:grid;gap:6px}#designerModule .dsTools button{text-align:left;background:#233e54;color:#d5e9fa;border:1px solid #46627a;cursor:grab}#designerModule .dsTools button:hover{border-color:#ffad57;color:#ffad57}#designerModule .dsViewport{position:relative;overflow:hidden;background:#091522;border:1px solid #456078;border-radius:8px;min-height:40px;touch-action:none}#designerModule .dsCanvas{position:absolute;left:0;top:0;width:800px;height:480px;transform-origin:0 0;background:#0e2135;overflow:hidden;isolation:isolate}#designerModule .dsCanvas.edit{background-image:linear-gradient(#7897b015 1px,transparent 1px),linear-gradient(90deg,#7897b015 1px,transparent 1px);background-size:10px 10px}#designerModule .dsWidget{position:absolute;border:1px solid #46647b;border-radius:11px;background:linear-gradient(135deg,#294b62,#162e43);padding:10px;display:flex;flex-direction:column;justify-content:center;gap:4px;overflow:hidden;box-shadow:0 4px 9px #0003;user-select:none}#designerModule .dsWidget.edit{cursor:move;touch-action:none}#designerModule .dsWidget.selected{outline:2px solid #ffad57;outline-offset:-2px}#designerModule .dsWidget .dsLabel{font-weight:650;line-height:1.14;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#designerModule .dsWidget .dsVal{font-size:1.65em;font-weight:750;font-variant-numeric:tabular-nums;line-height:1.05;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#designerModule .dsWidget small{font-size:10px;white-space:nowrap}#designerModule .dsWidget .dsSizer{position:absolute;right:0;bottom:0;width:17px;height:17px;background:#ffad57;border-radius:5px 0 0 0;cursor:nwse-resize;z-index:5}#designerModule .dsWidget .dsInputRow{display:flex;gap:4px;min-width:0}#designerModule .dsWidget input{width:100%;min-width:0;font-size:inherit;padding:4px 5px;color:white}#designerModule .dsWidget button{font-size:inherit;padding:4px 7px;min-height:24px;border-radius:5px;white-space:nowrap}#designerModule .dsWidget svg{width:100%;min-height:0;flex:1;overflow:visible}#designerModule .dsWidget[data-kind=text]{background:transparent;border:0;box-shadow:none;padding:4px}#designerModule .dsProps label{display:block;font-size:10px;margin:5px 0 2px}#designerModule .dsProps input,#designerModule .dsProps select{font-size:12px;padding:5px;min-width:0;width:100%;height:29px}#designerModule .dsProps input[type=color]{padding:2px}#designerModule .dsPairs{display:grid;grid-template-columns:1fr 1fr;gap:4px}#designerModule .dsRegs{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin-top:8px}#designerModule .dsReg{padding:5px 6px;background:#142b40;border:1px solid #35516b;border-radius:6px;font-size:11px;white-space:nowrap;overflow:hidden}#designerModule .dsReg strong{display:block;color:#8bd5ff;font-size:14px}#designerModule .dsRun .dsLayout{grid-template-columns:minmax(0,1fr)}#designerModule .dsRun .dsSide{display:none}#designerModule .dsRun .dsViewport{max-width:100%;width:min(100%,1000px);margin:auto}#designerModule .dsRun .dsEditOnly{display:none!important}#designerModule .dsStatus{font-size:12px;color:#a8c9df;min-height:20px;margin:8px 0}main:has(#designerModule:not([hidden])){max-width:1440px}#designerModule .dsWidget .dsLabel,#designerModule .dsWidget .dsVal,#designerModule .dsWidget .dsInputRow{flex-shrink:0}#designerModule .dsWidget small{position:absolute;right:20px;bottom:4px;line-height:1}#designerModule .dsWidget[data-kind=switch]{flex-direction:row;align-items:center;justify-content:space-between;gap:8px}#designerModule .dsWidget[data-kind=switch] .dsLabel{flex:1;min-width:0}#designerModule .dsWidget[data-kind=switch] .dsVal{font-size:1.15em}#designerModule .dsWidget[data-kind=switch] button{min-width:60px}#designerModule .dsWidget[data-kind=lamp] .dsVal{font-size:1.35em}#designerModule .dsWidget[data-kind=input] .dsVal{font-size:1.25em}#designerModule .dsWidget[data-kind=input]{gap:3px}#designerModule .dsTools button{padding:7px 8px;line-height:1.25}#designerModule .dsHead{display:flex;justify-content:space-between;gap:12px;align-items:center}#designerModule .dsHead p{font-size:12px;margin:4px 0}#designerModule .dsHead .badge{white-space:nowrap}#designerModule .dsPropEmpty{font-size:12px;color:#9ab4cb;line-height:1.5}#designerModule .dsRun #dsPageRename,#designerModule .dsRun #dsPageAdd,#designerModule .dsRun #dsPageDelete{display:none}@media(max-width:760px){#designerModule .dsLayout{grid-template-columns:1fr}#designerModule .dsTools{grid-template-columns:repeat(3,1fr)}#designerModule .dsRegs{grid-template-columns:repeat(4,minmax(0,1fr))}#designerModule .dsHead{flex-wrap:wrap}#designerModule .dsSide{padding:8px}}
 </style>
-<div hidden id="th37"></div><template id="heat37UI">
+<iframe id="desk38" title="Andon remote console" hidden sandbox="allow-scripts" style="width:100%;height:800px;border:0" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&lt;title&gt;Titan X / Andon 38&lt;/title&gt;
+&lt;style&gt;
+*{box-sizing:border-box}body{margin:0;background:#0a1017;color:#f3f7fd;font:15px Arial,sans-serif;--line:#283747;--mint:#77e4c3;--gold:#ffbc76;--mut:#9bafc4;font-variant-numeric:tabular-nums}
+main{max-width:1380px;margin:auto;padding:24px 3vw 60px}header,.row,nav,.actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding-bottom:19px;border-bottom:1px solid var(--line)}strong{font-size:19px;letter-spacing:-.4px}strong:before{content:&quot;&quot;;display:inline-block;width:29px;height:18px;vertical-align:middle;margin-right:11px;transform:skew(-18deg);background:repeating-linear-gradient(90deg,var(--mint) 0 6px,transparent 6px 10px)}
+small,em,.badge{font:600 11px monospace;letter-spacing:1.1px;text-transform:uppercase;color:var(--mut)}
+.badge{padding:8px 12px;border-radius:5px;background:#203c39;color:var(--mint)}.offline{background:#512e2d;color:#ffbba1}
+h1{font-size:clamp(30px,4vw,48px);margin:8px 0;letter-spacing:-1.9px}h2{font-size:18px;letter-spacing:-.35px;margin:0}
+p{color:var(--mut);line-height:1.5;margin:6px 0}.hero{margin:28px 0 20px}.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+article,.block{border:1px solid var(--line);border-radius:14px;background:#121d29;padding:19px;min-width:0}
+.metric b{display:block;font-size:31px;letter-spacing:-1px;margin-top:10px}
+button,a{border:1px solid #34485b;background:#1c2b3b;color:#eef6ff;font:600 14px Arial;padding:12px 15px;border-radius:8px;cursor:pointer;text-decoration:none;min-height:43px}button:hover:enabled,a:hover{filter:brightness(1.25)}button:disabled{opacity:.4;cursor:default}
+#alarm{background:linear-gradient(105deg,#122737,#15202e);border:1px solid #294457;padding:17px 20px;border-radius:14px;margin:16px 0 22px}
+#lamp{width:23px;height:23px;display:inline-block;border-radius:50%;background:#193954;border:3px solid #476886;margin:0 6px}
+#alarm.ring #lamp{animation:blink 1s steps(1,end) infinite}@keyframes blink{0%{background:#dbf6ff;border-color:#31b4ff;box-shadow:0 0 20px #00aaff}50%{background:#193954;border-color:#476886;box-shadow:none}}
+#off{background:#ff946f;color:#201416;border:0}#seconds{color:#a3dfff;font:bold 18px monospace}
+#stations{margin:14px 0 18px}.card{position:relative;overflow:hidden;padding:17px;display:flex;flex-direction:column;gap:15px}
+.card:before{content:&quot;&quot;;position:absolute;top:0;left:0;width:100%;height:3px;background:var(--tone)}
+.card svg{width:43px;height:43px;stroke:var(--tone);fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7}
+.card b{font-size:20px;letter-spacing:-.6px}.card em{color:var(--tone);line-height:1.5;min-height:32px}.card p{font-size:13px;min-height:21px;margin:0}
+.card button{width:100%;margin-top:auto}.card.open{background:linear-gradient(165deg,#362723,#161f2b)}.open button{background:var(--tone);color:#241c19;border:none}
+.bottom{display:grid;grid-template-columns:1fr 1.7fr;gap:14px}.track{height:6px;background:#253443;margin:7px 0 17px;border-radius:4px}.track div{height:100%;border-radius:4px;background:#79b8ff;transition:width .5s}
+#bars{margin-top:22px}table{width:100%;margin:15px 0;border-collapse:collapse;text-align:left;font-size:13px}td,th{padding:12px 6px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--mut)}.scroll{overflow:auto}#feedback{color:var(--gold);font:13px monospace}footer{padding-top:18px}
+@media(max-width:970px){.grid{grid-template-columns:repeat(3,1fr)}.bottom{grid-template-columns:1fr}}
+@media(max-width:610px){.grid{grid-template-columns:1fr 1fr;gap:8px}.grid article:last-child{grid-column:span 2}.card,article,.block{padding:13px}.row{gap:8px}.actions{width:100%}button{flex:1}small{font-size:10px}.card b{font-size:17px}}
+.bottom,#export,footer{display:none!important}main{padding-bottom:8px}&lt;/style&gt;&lt;main&gt;
+&lt;header&gt;&lt;strong&gt;TITAN X / ANDON 38&lt;/strong&gt;&lt;nav&gt;&lt;small id=&quot;tg&quot;&gt;Telegram —&lt;/small&gt;&lt;span class=&quot;badge&quot; id=&quot;connection&quot;&gt;Connecting&lt;/span&gt;&lt;a href=&quot;/report.csv&quot; id=&quot;export&quot; download=&quot;Andon38.csv&quot;&gt;↓ Export CSV&lt;/a&gt;&lt;/nav&gt;&lt;/header&gt;
+&lt;div class=&quot;row hero&quot;&gt;&lt;div&gt;&lt;small&gt;RE Automation / Remote console&lt;/small&gt;&lt;h1&gt;Response desk&lt;/h1&gt;&lt;p id=&quot;prompt&quot;&gt;Connecting to station…&lt;/p&gt;&lt;/div&gt;&lt;small id=&quot;time&quot;&gt;&lt;/small&gt;&lt;/div&gt;
+&lt;div class=&quot;grid&quot; id=&quot;metrics&quot;&gt;&lt;/div&gt;
+&lt;div id=&quot;alarm&quot; class=&quot;row&quot;&gt;&lt;div class=&quot;row&quot;&gt;&lt;i id=&quot;lamp&quot;&gt;&lt;/i&gt;&lt;div&gt;&lt;small&gt;GPIO 13 &amp;nbsp; / &amp;nbsp; 30s cycle&lt;/small&gt;&lt;h2 id=&quot;phase&quot;&gt;Waiting&lt;/h2&gt;&lt;/div&gt;&lt;span id=&quot;seconds&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;div class=&quot;actions&quot;&gt;&lt;button id=&quot;enable&quot;&gt;Enable sound&lt;/button&gt;&lt;button id=&quot;off&quot; disabled&gt;Alarm OFF&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div class=&quot;row&quot;&gt;&lt;h2&gt;Operator calls&lt;/h2&gt;&lt;span id=&quot;feedback&quot;&gt;&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;grid&quot; id=&quot;stations&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;bottom&quot;&gt;&lt;div class=&quot;block&quot;&gt;&lt;div class=&quot;row&quot;&gt;&lt;h2&gt;Call frequency&lt;/h2&gt;&lt;small&gt;Last 24h&lt;/small&gt;&lt;/div&gt;&lt;div id=&quot;bars&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div class=&quot;block&quot;&gt;&lt;div class=&quot;row&quot;&gt;&lt;h2&gt;Recent closures&lt;/h2&gt;&lt;small&gt;Last 8&lt;/small&gt;&lt;/div&gt;&lt;div class=&quot;scroll&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;ID&lt;/th&gt;&lt;th&gt;Station&lt;/th&gt;&lt;th&gt;Response&lt;/th&gt;&lt;th&gt;Open time&lt;/th&gt;&lt;th&gt;Status&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody id=&quot;history&quot;&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;footer&gt;&lt;small id=&quot;foot&quot;&gt;&lt;/small&gt;&lt;p&gt;Alarm OFF silences the cycle. Use Accept and Resolve to close each ticket separately.&lt;/p&gt;&lt;/footer&gt;&lt;/main&gt;
+&lt;script&gt;
+const el=id=&gt;document.getElementById(id),names=[&#x27;Machine&#x27;,&#x27;Material&#x27;,&#x27;Quality&#x27;,&#x27;Electrical&#x27;,&#x27;Supervisor&#x27;],pins=[18,19,14,32,33];
+const paths=[&#x27;M4 28V13l8 5v-5l8 5V6h5l2 22z M9 23h2m4 0h2m4 0h2&#x27;,&#x27;M16 3L3 10v13l13 6 13-6V10zM3 10l13 7 13-7M16 17v12M10 7l13 7&#x27;,&#x27;M16 3l11 5v8q0 9-11 13Q5 25 5 16V8zM10 16l4 4 8-9&#x27;,&#x27;M18 2L6 18h9l-2 12 13-17h-9z&#x27;,&#x27;M5 27v-3q0-6 11-6t11 6v3z M22 10a6 6 0 1 1-12 0 6 6 0 0 1 12 0&#x27;];
+let data,local=false,msg=&#x27;&#x27;,last=0,posting=false,refreshing=false;
+function put(k,v){el(k).textContent=v}
+function dur(v){return v==null?&#x27;—&#x27;:v&lt;60?v+&#x27;s&#x27;:Math.floor(v/60)+&#x27;m &#x27;+v%60+&#x27;s&#x27;}
+function sync(){draw()}
+ let audio,volume,voice,wave,mod,until=0;
+ let note=&#x27;&#x27;;
+ function silence(){
+   if(!voice)return;
+   const now=audio.currentTime;
+   volume.gain.cancelScheduledValues(now);
+   volume.gain.setTargetAtTime(0,now,.008);
+   voice.stop(now+.04);wave.stop(now+.04);voice=null;until=0
+ }
+ function siren(ms){
+   if(!audio||audio.state!==&#x27;running&#x27;||ms&lt;=0){silence();return}
+   const now=audio.currentTime;
+   if(!voice||until&lt;=now){
+     silence();
+     volume=audio.createGain();volume.gain.value=0;
+     voice=audio.createOscillator();voice.type=&#x27;sine&#x27;;voice.frequency.value=720;
+     wave=audio.createOscillator();wave.type=&#x27;sine&#x27;;wave.frequency.value=1.35;
+     mod=audio.createGain();mod.gain.value=195;
+     wave.connect(mod);mod.connect(voice.frequency);voice.connect(volume);volume.connect(audio.destination);
+     voice.start();wave.start()
+   }
+   until=now+ms/1000;
+   volume.gain.cancelScheduledValues(now);
+   volume.gain.setTargetAtTime(.075,now,.012);
+   volume.gain.setTargetAtTime(0,until,.008)
+ }
+ async function unlock(){
+   try{
+     if(!audio)audio=new (window.AudioContext||window.webkitAudioContext)();
+     if(audio.state!==&#x27;running&#x27;)await audio.resume();
+     if(audio.state!==&#x27;running&#x27;)throw Error();
+     note=&#x27;Sound enabled on this device&#x27;;sync()
+   }catch{msg=&#x27;Allow audio in this browser and try again&#x27;;sync()}
+ }
+ el(&#x27;enable&#x27;).onclick=unlock;
+el(&#x27;stations&#x27;).innerHTML=names.map((name,i)=&gt;&#x27;&lt;article class=&quot;card&quot; id=&quot;c&#x27;+i+&#x27;&quot;&gt;&lt;div class=&quot;row&quot;&gt;&lt;svg viewBox=&quot;0 0 32 32&quot;&gt;&lt;path d=&quot;&#x27;+paths[i]+&#x27;&quot;/&gt;&lt;/svg&gt;&lt;small&gt;0&#x27;+(i+1)+&#x27; / IO&#x27;+pins[i]+&#x27;&lt;/small&gt;&lt;/div&gt;&lt;b&gt;&#x27;+name+&#x27;&lt;/b&gt;&lt;em id=&quot;s&#x27;+i+&#x27;&quot;&gt;&lt;/em&gt;&lt;p id=&quot;p&#x27;+i+&#x27;&quot;&gt;&lt;/p&gt;&lt;button id=&quot;b&#x27;+i+&#x27;&quot;&gt;Call&lt;/button&gt;&lt;/article&gt;&#x27;).join(&#x27;&#x27;);
+function draw(){
+ if(!data)return;
+ const d=data,age=Date.now()-last,up=d.live&amp;&amp;age&lt;11000,now=d.now+Math.floor(age/1000),m=d.metrics;
+ const waiting=d.active.filter(a=&gt;!a.ack),late=waiting.filter(a=&gt;a.raised);
+ put(&#x27;time&#x27;,new Date().toLocaleString());put(&#x27;connection&#x27;,!up?&#x27;OFFLINE&#x27;:d.demo?&#x27;DEMO&#x27;:&#x27;LIVE / &#x27;+d.ip);el(&#x27;connection&#x27;).classList.toggle(&#x27;offline&#x27;,!up);
+ put(&#x27;tg&#x27;,&#x27;&#x27;+d.telegram);put(&#x27;feedback&#x27;,msg||d.note);
+ put(&#x27;prompt&#x27;,!up?&#x27;Last known state. Commands locked.&#x27;:late.length?late.length+&#x27; overdue · respond to the oldest call first.&#x27;:waiting.length?waiting.length+&#x27; waiting for a response.&#x27;:d.active.length?&#x27;All open calls have been accepted.&#x27;:&#x27;All five stations are clear.&#x27;);
+ el(&#x27;metrics&#x27;).hidden=true;el(&#x27;metrics&#x27;).style.display=&#x27;none&#x27;;el(&#x27;metrics&#x27;).innerHTML=[[&#x27;Open now&#x27;,d.active.length],[&#x27;Waiting&#x27;,waiting.length],[&#x27;Calls / 24h&#x27;,m.calls],[&#x27;Avg response&#x27;,dur(m.response)],[&#x27;Avg resolution&#x27;,dur(m.repair)]].map(([k,v])=&gt;&#x27;&lt;article class=&quot;metric&quot;&gt;&lt;small&gt;&#x27;+k+&#x27;&lt;/small&gt;&lt;b&gt;&#x27;+v+&#x27;&lt;/b&gt;&lt;/article&gt;&#x27;).join(&#x27;&#x27;);
+ let on=!!d.on,ms=d.ms-age;
+ if(ms&lt;=0&amp;&amp;d.alarm){on=!on;ms+=30000}
+ const ring=up&amp;&amp;d.alarm&amp;&amp;on;
+ el(&#x27;alarm&#x27;).classList.toggle(&#x27;ring&#x27;,!!ring);siren(ring?Math.min(ms,11000-age):0);
+ put(&#x27;phase&#x27;,!up?&#x27;Unknown&#x27;:!d.alarm?&#x27;Standby&#x27;:on?&#x27;Alarm active&#x27;:&#x27;Quiet interval&#x27;);
+ put(&#x27;seconds&#x27;,up&amp;&amp;d.alarm?Math.ceil(ms/1000)+&#x27; s&#x27;:&#x27;&#x27;);
+ el(&#x27;enable&#x27;).disabled=audio?.state===&#x27;running&#x27;;put(&#x27;enable&#x27;,el(&#x27;enable&#x27;).disabled?&#x27;Sound enabled&#x27;:&#x27;Enable sound&#x27;);
+ el(&#x27;off&#x27;).disabled=!up||!d.alarm||posting||d.busy;
+ names.forEach((n,i)=&gt;{
+  const a=d.active.find(t=&gt;t.channel===i),step=!a?0:a.ack?2:1;
+  el(&#x27;c&#x27;+i).style.setProperty(&#x27;--tone&#x27;,[&#x27;#78dfc4&#x27;,a?.raised?&#x27;#ff926f&#x27;:&#x27;#ffbc76&#x27;,&#x27;#9bc7ff&#x27;][step]);
+  el(&#x27;c&#x27;+i).classList.toggle(&#x27;open&#x27;,step===1);
+  put(&#x27;s&#x27;+i,!a?&#x27;Ready&#x27;:&#x27;#&#x27;+a.id+&#x27; / &#x27;+(a.ack?&#x27;Accepted&#x27;:a.raised?&#x27;Overdue&#x27;:&#x27;Waiting&#x27;));
+  put(&#x27;p&#x27;+i,a?dur(Math.max(0,now-a.opened))+&#x27; · &#x27;+(a.owner||&#x27;Open&#x27;):&#x27;No open call&#x27;);
+  const b=el(&#x27;b&#x27;+i);b.disabled=!up||posting||d.busy;b.textContent=[&#x27;Call&#x27;,&#x27;Accept&#x27;,&#x27;Resolve&#x27;][step];
+  b.onclick=()=&gt;send(3801+i+10*step)
+ });
+ el(&#x27;bars&#x27;).innerHTML=d.counts.map((v,i)=&gt;&#x27;&lt;div class=&quot;row&quot;&gt;&#x27;+names[i]+&#x27;&lt;b&gt;&#x27;+v+&#x27;&lt;/b&gt;&lt;/div&gt;&lt;div class=&quot;track&quot;&gt;&lt;div style=&quot;width:&#x27;+100*v/Math.max(1,...d.counts)+&#x27;%&quot;&gt;&lt;/div&gt;&lt;/div&gt;&#x27;).join(&#x27;&#x27;);
+ el(&#x27;history&#x27;).innerHTML=d.history.map(a=&gt;&#x27;&lt;tr&gt;&lt;td&gt;#&#x27;+a.id+&#x27;&lt;/td&gt;&lt;td&gt;&#x27;+names[a.channel]+&#x27;&lt;/td&gt;&lt;td&gt;&#x27;+dur(a.ack?a.ack-a.opened:null)+&#x27;&lt;/td&gt;&lt;td&gt;&#x27;+dur(a.closed-a.opened)+&#x27;&lt;/td&gt;&lt;td&gt;&#x27;+a.result+&#x27;&lt;/td&gt;&lt;/tr&gt;&#x27;).join(&#x27;&#x27;)||&#x27;&lt;tr&gt;&lt;td colspan=&quot;5&quot;&gt;No closed tickets yet&lt;/td&gt;&lt;/tr&gt;&#x27;;
+ put(&#x27;foot&#x27;,(d.demo?&#x27;Demo · example history&#x27;:&#x27;ESP32 · server records&#x27;)+&#x27; / Reminder after &#x27;+d.sla+&#x27;s · averages for calls opened in last 24h&#x27;);
+}
+
+let pending=&#x27;&#x27;,session=&#x27;&#x27;;
+function send(v){
+ if(!data||!data.live||posting)return;
+ pending=Array.from(crypto.getRandomValues(new Uint8Array(8)),x=&gt;x.toString(16).padStart(2,&#x27;0&#x27;)).join(&#x27;&#x27;).toUpperCase();
+ posting=true;let id=pending;setTimeout(()=&gt;{if(id===pending){posting=false;pending=&#x27;&#x27;;msg=&#x27;Unconfirmed · verify state&#x27;;draw()}},7000);msg=&#x27;Awaiting ESP32&#x27;;draw();
+ parent.postMessage({type:&#x27;cmd38&#x27;,id:pending,v,rev:data.rev,session},&#x27;*&#x27;)
+}
+window.addEventListener(&#x27;message&#x27;,e=&gt;{
+ if(e.source!==parent||!e.data||e.data.type!==&#x27;dev38&#x27;)return;
+ const t=e.data.t;
+ if(!t){silence();if(data){data.live=false;draw()}return}
+ if(t.nonce!==session){posting=false;msg=&#x27;&#x27;;pending=&#x27;&#x27;;session=t.nonce}
+ const r=t.ix,now=Math.floor(Date.now()/1000);
+ if(pending&amp;&amp;pending===t.ixAck){msg=t.ixCode===0?&#x27;Confirmed by ESP32&#x27;:&#x27;Rejected · check state&#x27;;posting=false;pending=&#x27;&#x27;}
+ data={now,live:true,ip:t.ixIP,rev:r[14],alarm:r[11],on:r[12],ms:r[13],active:[],metrics:{},counts:[],history:[],telegram:&#x27;Direct MQTT&#x27;,note:&#x27;Reports on server PC&#x27;};
+ for(let i=0;i&lt;5;i++)if(r[i+1])data.active.push({channel:i,id:(i+1)+&#x27; · &#x27;+r[17+i],opened:now-r[i+6],ack:r[i+1]===2?now:null});
+ last=Date.now();draw()
+});
+el(&#x27;off&#x27;).onclick=()=&gt;send(3899);setInterval(draw,500);
+new ResizeObserver(()=&gt;parent.postMessage({type:&#x27;height38&#x27;,h:document.body.offsetHeight},&#x27;*&#x27;)).observe(document.body);
+&lt;/script&gt;&lt;/html&gt;
+"></iframe><div hidden id="th37"></div><template id="heat37UI">
 <style>
 *{box-sizing:border-box}section{--sky:#68d5ff;--cold:#68d5ff;--dim:#99adbf;--rim:#2b4055;max-width:1100px;margin:22px auto;background:#0e1824;color:#f6fbff;border-radius:22px;border:1px solid var(--rim);overflow:hidden;font:15px Arial,sans-serif;text-align:left}
 header,footer,.bar,.row,.buttons{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between;padding:20px 25px}header{border-bottom:1px solid var(--rim)}
@@ -333,7 +462,7 @@ function draw(){graph('signalChart','signalRange','rssi','#ffad57');graph('ramCh
 function reset(){if(c){const old=c;c=null;old.end(true)}active=null;broker=false;device=false;connecting=false;last=0;nonce='';core=null;refresh()}
 function connect(s){if(!window.mqtt){note('MQTT.js failed to load. Check internet/CDN.');return}const h=s.host.toLowerCase(),d=s.dev;if(!/^[a-zA-Z0-9.-]+$/.test(h)||!/^[0-9A-F]{12}$/.test(d)||!s.user){note('Enter hostname, 12-character device ID and full dashboard token.');return}reset();prefix='esp32lab/'+d+'/';$('chat').replaceChildren();$('terminal').replaceChildren();samples=[];draw();const prior=read();save(s,false,prior.user===s.user&&prior.host===s.host&&prior.dev===s.dev&&(prior.pw||'')===s.pw);active=s;connecting=true;note('Connecting via TLS WebSocket…');refresh();const isFlespi=h==='mqtt.flespi.io';let x;try{x=mqtt.connect(isFlespi?'wss://mqtt.flespi.io:443/':'wss://'+h+':8084/mqtt',{username:s.user,...(isFlespi?{}:{password:s.pw}),clientId:'web-'+crypto.randomUUID(),clean:true,connectTimeout:10000,reconnectPeriod:s.autoConnect?5000:0,protocolVersion:4})}catch(e){connecting=false;refresh();note('Connection failed: '+e.message);return}c=x;
 x.on('connect',()=>{if(c!==x)return;broker=true;connecting=false;device=false;last=0;nonce='';x.subscribe([prefix+'status',prefix+'telemetry',prefix+'chat/out',prefix+'console',prefix+'lab/report',prefix+'lab/benchmark',prefix+'nx/state',prefix+'nx/result',prefix+'tt/state',prefix+'tt/result'],(err,granted)=>{if(c!==x)return;if(err||(granted||[]).some(g=>g.qos>=128)){note('Subscription refused. Check device ID and token ACL.');return}save(s,false,true);note('Broker connected. Waiting for fresh ESP32 telemetry. '+(s.rememberToken?'Login remembered on this browser.':'Login is session only.'));});refresh()});
-x.on('message',(topic,payload,packet)=>{if(c!==x)return;const m=payload.toString();if(topic===prefix+'tt/state'||topic===prefix+'tt/result'){ttMessage(topic,m,packet);return;}if(topic===prefix+'nx/state'||topic===prefix+'nx/result'){nxMessage(topic,m,packet);return;}if(topic===prefix+'lab/report'||topic===prefix+'lab/benchmark'){if(!packet.retain){try{const x=JSON.parse(m);if(topic.endsWith('/report')){auditReport=x;$('auditOutput').textContent=JSON.stringify(x,null,2);$('exportAudit').disabled=false}else $('benchOutput').textContent=JSON.stringify(x,null,2)}catch{}}return;}if(topic===prefix+'status'){if(m==='offline'){device=false;last=0;nonce=''}else if(m==='online')device=true}else if(topic===prefix+'telemetry'&&!packet.retain){try{const t=JSON.parse(m);if(typeof t.nonce!=='string'||!(/^[A-F0-9]{16}$/.test(t.nonce))||![t.build,t.rssi,t.heap,t.uptime].every(Number.isFinite)||typeof t.led!=='boolean')return;device=true;nonce=t.nonce;last=Date.now();core=t.core===1&&Number.isInteger(t.deployment)&&['auto','manual','locked'].includes(t.updateMode)?t:null;$('build').textContent=t.build;$('rssi').textContent=t.rssi;$('heap').textContent=Math.round(t.heap/1024);$('uptime').textContent=Math.floor(t.uptime/60)+'m '+t.uptime%60+'s';$('lamp').classList.toggle('on',t.led);$('ledText').textContent='Test LED '+(t.led?'ON':'OFF');samples.push({at:last,rssi:t.rssi,ram:Math.round(t.heap/1024)});if(samples.length>60)samples.shift();draw();hmMessage(t);drMessage(t);plMessage(t);twMessage(t);hsMessage(t);dsMessage(t);reMessage(t);brMessage(t);ctMessage(t);pnMessage(t);p26Refresh();p26Message(t);pw29Message(t);wcMessage(t);ncMessage(t);ixMessage(t);tbMessage(t);sdMessage(t);px35.accept(t);heat36.accept(t);heat37.accept(t)}catch{}}else if(topic===prefix+'chat/out'&&!packet.retain)log('ESP32',m);else if(topic===prefix+'console'&&!packet.retain)terminalLine(m);refresh()});
+x.on('message',(topic,payload,packet)=>{if(c!==x)return;const m=payload.toString();if(topic===prefix+'tt/state'||topic===prefix+'tt/result'){ttMessage(topic,m,packet);return;}if(topic===prefix+'nx/state'||topic===prefix+'nx/result'){nxMessage(topic,m,packet);return;}if(topic===prefix+'lab/report'||topic===prefix+'lab/benchmark'){if(!packet.retain){try{const x=JSON.parse(m);if(topic.endsWith('/report')){auditReport=x;$('auditOutput').textContent=JSON.stringify(x,null,2);$('exportAudit').disabled=false}else $('benchOutput').textContent=JSON.stringify(x,null,2)}catch{}}return;}if(topic===prefix+'status'){if(m==='offline'){device=false;last=0;nonce=''}else if(m==='online')device=true}else if(topic===prefix+'telemetry'&&!packet.retain){try{const t=JSON.parse(m);if(typeof t.nonce!=='string'||!(/^[A-F0-9]{16}$/.test(t.nonce))||![t.build,t.rssi,t.heap,t.uptime].every(Number.isFinite)||typeof t.led!=='boolean')return;device=true;nonce=t.nonce;last=Date.now();core=t.core===1&&Number.isInteger(t.deployment)&&['auto','manual','locked'].includes(t.updateMode)?t:null;$('build').textContent=t.build;$('rssi').textContent=t.rssi;$('heap').textContent=Math.round(t.heap/1024);$('uptime').textContent=Math.floor(t.uptime/60)+'m '+t.uptime%60+'s';$('lamp').classList.toggle('on',t.led);$('ledText').textContent='Test LED '+(t.led?'ON':'OFF');samples.push({at:last,rssi:t.rssi,ram:Math.round(t.heap/1024)});if(samples.length>60)samples.shift();draw();hmMessage(t);drMessage(t);plMessage(t);twMessage(t);hsMessage(t);dsMessage(t);reMessage(t);brMessage(t);ctMessage(t);pnMessage(t);p26Refresh();p26Message(t);pw29Message(t);wcMessage(t);ncMessage(t);ixMessage(t);tbMessage(t);sdMessage(t);px35.accept(t);heat36.accept(t);desk38.receive(t);heat37.accept(t)}catch{}}else if(topic===prefix+'chat/out'&&!packet.retain)log('ESP32',m);else if(topic===prefix+'console'&&!packet.retain)terminalLine(m);refresh()});
 x.on('close',()=>{if(c===x){broker=false;device=false;last=0;nonce='';connecting=s.autoConnect;refresh()}});x.on('reconnect',()=>{if(c===x){connecting=true;note('Reconnecting to broker…');refresh()}});x.on('error',err=>{if(c!==x)return;const auth=/bad username|not authorized|not authorised|authentication|bad user name/i.test(err.message)||[4,5,134,135].includes(err.code);if(auth){reset();save(s,true,false);note('MQTT authentication failed. Verify the full active dashboard token; automatic retries stopped.')}else note('MQTT error: '+err.message)});
 }
 $('login').onsubmit=e=>{e.preventDefault();connect(settings())};
@@ -804,7 +933,7 @@ const heat36=(()=>{
   if(k!==key){key=k;t=null;at=0;pending=null;edit=false;note='';el('entry').value=''}
   host.hidden=!k;
   if(!demo&&document.getElementById('on').parentElement){
-    for(const item of [$('on').parentElement,$('lamp'),$('ledText')])item.style.display=(k||Number($('build').textContent)===37)?'none':'';
+    for(const item of [$('on').parentElement,$('lamp'),$('ledText')])item.style.display=(k||[37,38].includes(Number($('build').textContent)))?'none':'';
   }
   if(!k)return;
   if(pending&&Date.now()-pending.at>5500){pending=null;note='No confirmation. Verify the reading.'}
@@ -992,4 +1121,23 @@ const heat37=(()=>{
  return {accept,sync}
 })();
 
+
+const desk38=(()=>{
+ const f=$('desk38');let at=0,snapshot;
+ function ready(){return live()&&snapshot&&nonce===snapshot.nonce&&Number($('build').textContent)===38&&Date.now()-at<11000}
+ function update(){let ok=!!ready();if(ok||!f.hidden)f.contentWindow.postMessage({type:'dev38',t:ok?snapshot:null},'*');f.hidden=!ok}
+ function receive(t){
+ if(t.build===38&&t.ixOK&&Array.isArray(t.ix)&&t.ix.length===24&&t.ix[22]===38&&t.ix.every(v=>Number.isInteger(v)&&v>=0&&v<=65535)){
+ snapshot={nonce:t.nonce,ix:t.ix,ixIP:t.ixIP,ixAck:t.ixAck,ixCode:t.ixCode};at=Date.now()
+ }else snapshot=null;
+ update()
+ }
+ window.addEventListener('message',e=>{
+ if(e.source!==f.contentWindow||!e.data)return;
+ const {type,id,v,rev,session,h}=e.data;
+ if(type==='height38'&&Number.isFinite(h))f.style.height=Math.max(500,Math.min(h+20,2300))+'px';
+ if(type==='cmd38'&&ready()&&nonce===session&&snapshot.ix[14]===rev&&/^[A-F0-9]{16}$/.test(id)&&Number.isInteger(v)&&((v>=3801&&v<=3825)||v===3899))pub('command',nonce+'|ix38:'+id+':'+rev+':'+v)
+ });
+ f.onload=update;setInterval(()=>{if(!ready()&&!f.hidden)update()},500);return {receive}
+})();
 </script></html>

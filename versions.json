@@ -158,5 +158,10 @@
     "build": 37,
     "name": "TITAN X THERMAL 37",
     "description": "Repeating alarm, 30 second phases, GPIO13 and HMI lamp, dashboard siren and Alarm OFF."
+  },
+  {
+    "build": 38,
+    "name": "TITAN X ANDON",
+    "description": "5 station response desk, server-side tickets and Telegram, HMI, alarm cycle."
   }
 ]
