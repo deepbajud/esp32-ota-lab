@@ -163,5 +163,10 @@
     "build": 38,
     "name": "TITAN X ANDON",
     "description": "5 station response desk, server-side tickets and Telegram, HMI, alarm cycle."
+  },
+  {
+    "build": 40,
+    "name": "TITAN X TWIN",
+    "description": "Server logic, 3D cell and 64-input journal. Requires LIVE40 on PC."
   }
 ]
